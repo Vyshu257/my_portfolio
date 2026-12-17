@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>M. Vyshnavi | Portfolio</title>
+<meta name="claude:search" content="An elegant light blue one-page portfolio for M. Vyshnavi, a computer science (AI and ML) student seeking an internship, with filterable skills, projects, a step-by-step concept walkthrough, education and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f9fd;--ink:#1f3a56;--card:#fff;--hero:#dbeafa;--sun:#c6dcf3;--pink:#6f9fd0;--mint:#c6dcf3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a26;--ink:#dcebfa;--card:#172434;--hero:#1b2e44;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a26;--ink:#dcebfa;--card:#172434;--hero:#1b2e44;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1}
+h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:1.5rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:5px;width:100%;background:var(--pink);transform-origin:left;transform:scaleX(0);z-index:9}
+.w{max-width:62rem;margin:auto;padding:0 1.25rem}
+.hero{background:var(--hero);color:var(--ink);padding:1.5rem 0 5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;font-weight:600;margin-bottom:4rem}
+nav a{text-decoration:none}
+h1{font-size:clamp(2.6rem,11vw,6.5rem)}
+.hero p{max-width:32rem;font-size:1.2rem;margin:1rem 0 1.5rem}
+.btn{display:inline-block;background:var(--sun);color:#1b1640;padding:.7rem 1.4rem;border-radius:2rem;font-weight:600;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translate(-2px,-3px)}
+.tick{background:var(--sun);color:#1b1640;overflow:hidden;white-space:nowrap;padding:.7rem 0;font:600 1.25rem "Cormorant Garamond",Georgia,serif}
+.tick div{display:inline-block}
+.tick span{margin:0 1.5rem}
+section{padding:4rem 0 0}
+button{font:600 .95rem "DM Sans",sans-serif;cursor:pointer;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:2rem;padding:.4rem 1rem}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--sun);border-top:3px solid var(--pink);border-radius:.8rem;padding:1.4rem;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+[hidden]{display:none}
+ol{list-style:none;margin-top:1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:.75rem}
+ol button{width:100%;height:100%;border-radius:1rem;text-align:left;padding:1rem}
+ol button[aria-pressed=true]{background:var(--sun);color:#1b1640}
+.time{border-left:4px solid var(--pink);padding-left:1.5rem}
+.time div{margin-bottom:1.5rem}
+footer{background:var(--hero);color:var(--ink);margin-top:5rem;padding:3rem 0}
+@media(prefers-reduced-motion:no-preference){
+.tick div{animation:move 18s linear infinite}
+h1,.hero p{animation:up .8s ease-out both}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+}
+@keyframes move{to{transform:translateX(-50%)}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header class="hero"><div class="w">
+<nav><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<h1>Machani<br>Vyshnavi</h1>
+<p>Third-year CSE (AI &amp; ML) student looking for an internship in AI applications and software development.</p>
+<a class="btn" href="#projects">See my projects</a>
+</div></header>
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+<main class="w">
+<section id="skills" class="rv"><h2>Skills</h2>
+<div class="row" id="filters"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="code">Programming</button><button aria-pressed="false" data-f="web">Web</button><button aria-pressed="false" data-f="tool">Tools</button></div>
+<div class="grid">
+<div class="card" data-c="code"><h3>Python</h3><p>Learning data structures and algorithms with it.</p></div>
+<div class="card" data-c="code" style="--c:var(--pink)"><h3>C and Java</h3><p>Java basics</p></div>
+<div class="card" data-c="web" style="--c:var(--sun)"><h3>HTML, CSS and JavaScript</h3><p>Basic webpage creation</p></div>
+<div class="card" data-c="tool"><h3>GitHub and VS Code</h3><p>Version control and editing</p></div>
+<div class="card" data-c="tool"><h3>AI tools</h3><p>ChatGPT, Claude, AI-assisted development</p></div>
+</div></section>
+<section id="projects" class="rv"><h2>Projects</h2>
+<div class="grid">
+<article class="card" style="--c:var(--sun)"><h3>Disaster Response Hub</h3><p>A disaster-management system to help manage floods and cyclones through rainfall and river-level monitoring, risk assessment, resource allocation, shelter assignment and evacuation route planning. It also explores classical and quantum optimization using QUBO and QAOA.</p></article>
+<article class="card"><h3>TripPack</h3><p>Developed a travel packing assistant web app that helps users organize essentials and get packing help based on their travel requirements.</p></article>
+<article class="card" style="--c:var(--pink)"><h3>SmartBus</h3><p>Bus tracking and management system. Developed a web app that provides bus route and stop information so users can access transport details easily.</p></article>
+<article class="card"><h3>Veinova</h3><p>Team member. Research and discussions on a wearable concept to help see veins during IV insertion.</p></article>
+<article class="card" style="--c:var(--pink)"><h3>Smart Property Protection</h3><p>Student project on digital land services. Visited a Sub-Registrar Office and MeeSeva Centre and contributed to a QR-based Property Shield Card concept.</p></article>
+</div>
+<h3 style="margin-top:2.5rem">How the Veinova idea would work</h3>
+<p>A concept we explored, not a built device. Select a step.</p>
+<ol id="steps"><li><button aria-pressed="true">1. Near-infrared light falls on the skin</button></li><li><button aria-pressed="false">2. A camera captures the reflected light</button></li><li><button aria-pressed="false">3. Computer vision picks out vein patterns</button></li><li><button aria-pressed="false">4. A display shows where the veins are</button></li></ol>
+</section>
+<section id="education" class="rv"><h2>Education</h2><div class="time">
+<div><h3>B.Tech CSE (AI &amp; ML), 2024–2028</h3><p>G. Pulla Reddy Engineering College (Autonomous), CGPA 8.78</p></div>
+<div><h3>Intermediate, 2022–2024</h3><p>Government Junior College, Kurnool, 96.1%</p></div>
+<div><h3>SSC, 2021–2022</h3><p>Sri Kasturi High School, Kurnool, 88.8%</p></div>
+</div></section>
+<section class="rv"><h2>Certificates</h2><div class="grid">
+<div class="card" style="--c:var(--sun)">Cisco Networking: NLP</div>
+<div class="card">NPTEL: Machine Learning and Foundations of Entrepreneurship</div>
+<div class="card">Startup Spark 2026 one-day workshop and NXT Wave buildathon: certificates</div>
+<div class="card">Hackathons: Smart India Hackathon, DhiQuest One-Day Hackathon, Idea Sprint National Innovation Challenge (IIT Tirupati)</div>
+</div></section>
+</main>
+<footer id="contact"><div class="w"><h2>Let’s talk</h2><p><a href="mailto:machanivyshnavi52@gmail.com">machanivyshnavi52@gmail.com</a><br><a href="https://www.linkedin.com/in/vyshnavi-machani-2a2b1b375" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://github.com/Vyshu257" target="_blank" rel="noopener">GitHub</a></p></div></footer>
+<script>
+var $=function(s){return [].slice.call(document.querySelectorAll(s))};
+var t=['Python','C','Java','HTML','CSS','JavaScript','GitHub','VS Code','AI & ML','DSA'].map(function(x){return '<span>'+x+' ✦</span>'}).join('');
+document.getElementById('tick').innerHTML=t+t+t+t;
+function pick(list,b){list.forEach(function(x){x.setAttribute('aria-pressed',x===b)})}
+$('#filters button').forEach(function(b){b.onclick=function(){pick($('#filters button'),b);$('[data-c]').forEach(function(c){c.hidden=b.dataset.f!=='all'&&c.dataset.c!==b.dataset.f})}});
+$('#steps button').forEach(function(b){b.onclick=function(){pick($('#steps button'),b)}});
+addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;document.getElementById('bar').style.transform='scaleX('+(h>0?scrollY/h:0)+')'},{passive:true});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})});$('.rv').forEach(function(e){io.observe(e)})}else{$('.rv').forEach(function(e){e.classList.add('in')})}
+</script>
+</body>
+</html>
